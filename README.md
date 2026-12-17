@@ -6,6 +6,20 @@ Taiel Lucile maintains this analysis repository. The Feed California Kinders lin
 
 This repository documents school-level attendance denominator estimates for transitional kindergarten (TK) and kindergarten (K) in California. It combines California Department of Education (CDE) enrollment and absenteeism records with district attendance and meal data to assess what can be measured, estimated, and compared across sources.
 
+## Start here for new collaborators
+
+Feed California Kinders studies how schools provide meals to students on half-day schedules, with a focus on transitional kindergarten (TK) and kindergarten (K).
+
+1. Read the [project overview](docs/START_HERE.md) for the research question and how we estimate attendance.
+2. Open the [Lodi K–5 study](studies/lodi_2025_26/README.md) for a district example with final report figures and R reproduction instructions. The figures use modeled attendance. The next check is whether comparable district attendance records change the school-level patterns.
+3. Read the [statewide matching review](docs/fns10_pubschls_2026_11_04_comparison.md) before working with the [candidate matches](results/2024_25/fns10_pubschls_2026_11_04_all_candidates_review_only.csv) or [manual review ledger](results/2024_25/fns10_sponsor_manual_review_ledger_2026_11_04.csv).
+
+### First statewide work session
+
+The immediate task is to see how well 2024–25 meal-claim sites can be linked to schools in the California Department of Education directory. Start with the existing exact-name baseline. Then compare a fuzzy name match across the full directory with a pass that restricts candidates to the corresponding district where that relationship is known. Review ambiguous names and cases where a meal sponsor serves schools outside its own district. Track confirmed links, unresolved candidates, and rejected matches so the team can reproduce the decisions.
+
+A school match identifies where meal claims may belong. The statewide claims aggregate meals across grades. The [source guide](data/README.md) describes the inputs and reproduction steps. The [research status](docs/current_status.md) records open measurement questions.
+
 ## Research scope
 
 School meal participation analyses depend on denominators aligned with the same schools, grades, and reporting periods as meal records. Statewide public CDE files report Census Day enrollment and combined TK/K absences, but not duration-weighted annual attended days by school and grade. The analyses therefore construct attendance proxies, assess their coverage, and compare them with district-reported attendance where compatible records are available.
