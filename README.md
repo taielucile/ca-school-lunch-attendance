@@ -1,60 +1,36 @@
 # California school meals and attendance
 
-**Attendance denominator analysis for [Feed California Kinders](https://github.com/whippedfruit/Feed-California-Kinders)**
+Welcome! This is Taiel Lucile's research workspace for the [Feed California Kinders project](https://github.com/whippedfruit/Feed-California-Kinders). Updated December 22, 2026.
 
-Taiel Lucile maintains this analysis repository. The Feed California Kinders link above leads to the team's shared project repository.
+We want to understand how school schedules affect young children's access to free breakfast and lunch. Our main focus is transitional kindergarten (TK) and kindergarten (K).
 
-This repository documents school-level attendance denominator estimates for transitional kindergarten (TK) and kindergarten (K) in California. It combines California Department of Education (CDE) enrollment and absenteeism records with district attendance and meal data to assess what can be measured, estimated, and compared across sources.
+**Are you new to this project? You do not need to know statistics or GitHub to get started.**
 
-## Research scope
-
-School meal participation analyses depend on denominators aligned with the same schools, grades, and reporting periods as meal records. Statewide public CDE files report Census Day enrollment and combined TK/K absences, but not duration-weighted annual attended days by school and grade. The analyses therefore construct attendance proxies, assess their coverage, and compare them with district-reported attendance where compatible records are available.
-
-## Research files
-
-| Resource | Contents |
+| Read in this order | What you will find |
 | --- | --- |
-| [Project overview](docs/START_HERE.md) | Research scope, analytical approach, and Ventura example |
-| [Results](results/README.md) | Statewide and district estimates, validation files, and meal-source reviews |
-| [Research status](docs/current_status.md) | Source-checked findings, corrections, and unresolved questions |
-| [Lodi 2025–26 meal analyses](studies/lodi_2025_26/README.md) | K–5 results and figures, the earlier kindergarten handoff, R reproduction, and source QA |
-| [2025–26 variable guide](docs/reading_2025_26_files.md) | File structure, fields, and missingness |
-| [Denominator methods](docs/denominator_method_note.md) | Measurement assumptions and sensitivity specifications |
-| [Calculation map](docs/repository_workflow.md) | Links between source files, scripts, checks, and outputs |
-| [Documentation index](docs/README.md) | District analyses, source audits, and earlier work |
-| [Source files and reproduction](data/README.md) | Input versions and commands |
+| **[1. Start here](docs/START_HERE.md)** | What the project is about and what we have learned so far |
+| **[2. Find the data](docs/DATA_MAP.md)** | Where the files are, what they contain, and how to download them |
+| **[3. Choose your first task](docs/CONTRIBUTOR_WORKPLAN.md)** | Three small ways you can help, with instructions |
+| [4. Latest project status](docs/current_status.md) | More detailed findings and remaining questions |
 
-## Main 2025–26 attendance estimate
+## What have we done?
 
-```text
-Estimated TK/K average daily attendance
-    = TK/K Census Day enrollment − (combined TK/K days absent / 180)
-```
-
-The 180-day term is an assumed school-year benchmark; Census enrollment does not account for individual enrollment duration. Alternative specifications use cumulative enrollment or allocate grouped absences to grades. The [method note](docs/denominator_method_note.md) describes these choices and their limitations.
-
-## Source-checked findings
-
-The statewide attendance and Ventura figures below come from the October 31, 2026 source review. The Lodi and meal-linkage entries incorporate the November follow-ups.
-
-- **Statewide:** 6,165 non-placeholder school records had positive TK/K Census enrollment; 5,912 supported the combined attendance estimate.
-- **Ventura:** [17 matched schools](results/2025_26/ventura_17_school_ada_validation.csv) have district-reported TK/K average daily attendance for comparison with the Census- and cumulative-based estimates.
-- **Lodi:** Across 31 matched schools, the district workbook records 70,667 kindergarten breakfasts and 203,639 lunches. The [Lodi handoff](studies/lodi_2025_26/README.md) compares these counts with modeled kindergarten attendance days. The workbook's meal service dates remain unverified.
-- **Statewide meal claims:** The [2024–25 FNS10 review](results/README.md#202425-statewide-meal-claims) uses the November 4 CDE directory and a manual review ledger to evaluate possible meal-site-to-school links. Statewide claims cover meals across grades.
-
-See [research status](docs/current_status.md) and the [October 31 source audit](docs/independent_research_integrity_audit_2026_10_31.md) for corrections and evidentiary scope.
-
-## Code and outputs
-
-| Location | Contents |
+| Area | What we learned |
 | --- | --- |
-| [`results/`](results/README.md) | Committed derived CSV and JSON files |
-| [`scripts/`](scripts/) | 2025–26 extraction, verification, and matching scripts |
-| [`R/`](R/) and [`RUN_ALL.R`](RUN_ALL.R) | Earlier 2024–25 analysis |
-| [`tests/`](tests/) | Integrity and regression checks |
-| [`data/`](data/README.md) | Source inventory and required input filenames |
-| [`docs/`](docs/README.md) | Methods, district notes, audits, and historical decisions |
+| California | We can estimate TK/K attendance for 5,912 schools with the available 2025–26 data. These are estimates, not actual attendance records. |
+| Irvine | We have five days of meals and attendance by grade. We tested whether we could predict kindergarten meal rates from school totals. The first model did not work. [See the study](studies/irvine_grade_mixing/README.md). |
+| Ventura | We compared our attendance estimates with actual district attendance for 17 schools. [See the comparison](results/2025_26/ventura_17_school_ada_validation.csv). |
+| Lodi | We compared meal rates for kindergarten through fifth grade across 31 schools. Rates depend on how we estimate attendance. [See the study and figures](studies/lodi_2025_26/K5_MEAL_COMPARISONS.md). |
+| School matching | California's meal records use site names, not always school IDs. We need to check which names belong to which schools. [See the review files](results/README.md#202425-statewide-meal-claims). |
 
-Original CDE and district inputs are managed separately. Committed `results/` files and new local `output/` runs should be compared using the documented source versions and processing steps.
+We cannot yet calculate a reliable statewide kindergarten meal rate. The statewide meal files count meals for the whole school, not by grade. Some of our files are also from different school years.
 
-The [research archive](docs/archive/README.md) contains superseded handoffs, earlier memos, and the previous README.
+## More resources
+
+- [All results](results/README.md)
+- [How our attendance estimates work](docs/denominator_method_note.md)
+- [How to reproduce the work](data/README.md)
+- [More detailed documentation](docs/README.md)
+- [How to contribute](CONTRIBUTING.md)
+
+The [shared project repository](https://github.com/whippedfruit/Feed-California-Kinders) contains the original data files. This repository contains analysis, results, and instructions.

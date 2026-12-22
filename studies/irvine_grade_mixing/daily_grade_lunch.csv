@@ -1,0 +1,431 @@
+school,grade,day,attendance,quantity,reported,quantity_if_omissions_zero
+Alderwood Elementary,K,3,68,13.0,True,13.0
+Alderwood Elementary,K,4,67,13.0,True,13.0
+Alderwood Elementary,K,5,67,13.0,True,13.0
+Alderwood Elementary,K,6,70,13.0,True,13.0
+Alderwood Elementary,K,7,66,13.0,True,13.0
+Bonita Canyon Elementary,K,3,31,15.0,True,15.0
+Bonita Canyon Elementary,K,4,31,14.0,True,14.0
+Bonita Canyon Elementary,K,5,30,15.0,True,15.0
+Bonita Canyon Elementary,K,6,30,13.0,True,13.0
+Bonita Canyon Elementary,K,7,30,12.0,True,12.0
+Brywood Elementary,K,3,48,16.0,True,16.0
+Brywood Elementary,K,4,49,17.0,True,17.0
+Brywood Elementary,K,5,49,19.0,True,19.0
+Brywood Elementary,K,6,49,22.0,True,22.0
+Brywood Elementary,K,7,48,18.0,True,18.0
+College Park Elementary,K,3,36,13.0,True,13.0
+College Park Elementary,K,4,38,13.0,True,13.0
+College Park Elementary,K,5,37,13.0,True,13.0
+College Park Elementary,K,6,38,13.0,True,13.0
+College Park Elementary,K,7,37,12.0,True,12.0
+Culverdale Elementary,K,3,58,14.0,True,14.0
+Culverdale Elementary,K,4,57,16.0,True,16.0
+Culverdale Elementary,K,5,61,17.0,True,17.0
+Culverdale Elementary,K,6,60,13.0,True,13.0
+Culverdale Elementary,K,7,58,19.0,True,19.0
+Cypress Village Elementary,K,3,97,51.0,True,51.0
+Cypress Village Elementary,K,4,95,50.0,True,50.0
+Cypress Village Elementary,K,5,92,50.0,True,50.0
+Cypress Village Elementary,K,6,93,46.0,True,46.0
+Cypress Village Elementary,K,7,97,54.0,True,54.0
+Deerfield Elementary,K,3,45,12.0,True,12.0
+Deerfield Elementary,K,4,45,10.0,True,10.0
+Deerfield Elementary,K,5,43,10.0,True,10.0
+Deerfield Elementary,K,6,45,8.0,True,8.0
+Deerfield Elementary,K,7,45,12.0,True,12.0
+Eastshore Elementary,K,3,42,14.0,True,14.0
+Eastshore Elementary,K,4,43,16.0,True,16.0
+Eastshore Elementary,K,5,42,15.0,True,15.0
+Eastshore Elementary,K,6,41,15.0,True,15.0
+Eastshore Elementary,K,7,43,13.0,True,13.0
+Eastwood Elementary,K,3,45,23.0,True,23.0
+Eastwood Elementary,K,4,46,22.0,True,22.0
+Eastwood Elementary,K,5,46,24.0,True,24.0
+Eastwood Elementary,K,6,48,20.0,True,20.0
+Eastwood Elementary,K,7,46,21.0,True,21.0
+Greentree Elementary,K,3,31,12.0,True,12.0
+Greentree Elementary,K,4,32,12.0,True,12.0
+Greentree Elementary,K,5,33,11.0,True,11.0
+Greentree Elementary,K,6,33,10.0,True,10.0
+Greentree Elementary,K,7,31,10.0,True,10.0
+Loma Ridge Elementary,K,3,79,20.0,True,20.0
+Loma Ridge Elementary,K,4,81,20.0,True,20.0
+Loma Ridge Elementary,K,5,79,25.0,True,25.0
+Loma Ridge Elementary,K,6,79,19.0,True,19.0
+Loma Ridge Elementary,K,7,78,20.0,True,20.0
+Meadow Park Elementary,K,3,52,26.0,True,26.0
+Meadow Park Elementary,K,4,52,27.0,True,27.0
+Meadow Park Elementary,K,5,53,27.0,True,27.0
+Meadow Park Elementary,K,6,53,26.0,True,26.0
+Meadow Park Elementary,K,7,53,25.0,True,25.0
+Northwood Elementary,K,3,30,13.0,True,13.0
+Northwood Elementary,K,4,32,14.0,True,14.0
+Northwood Elementary,K,5,31,14.0,True,14.0
+Northwood Elementary,K,6,32,15.0,True,15.0
+Northwood Elementary,K,7,32,13.0,True,13.0
+Oak Creek Elementary,K,3,88,30.0,True,30.0
+Oak Creek Elementary,K,4,88,32.0,True,32.0
+Oak Creek Elementary,K,5,88,30.0,True,30.0
+Oak Creek Elementary,K,6,86,32.0,True,32.0
+Oak Creek Elementary,K,7,87,34.0,True,34.0
+Canyon View Elementary,K,3,60,11.0,True,11.0
+Canyon View Elementary,K,4,61,11.0,True,11.0
+Canyon View Elementary,K,5,61,14.0,True,14.0
+Canyon View Elementary,K,6,59,14.0,True,14.0
+Canyon View Elementary,K,7,60,13.0,True,13.0
+Portola Springs Elementary,K,3,71,26.0,True,26.0
+Portola Springs Elementary,K,4,71,27.0,True,27.0
+Portola Springs Elementary,K,5,71,28.0,True,28.0
+Portola Springs Elementary,K,6,71,30.0,True,30.0
+Portola Springs Elementary,K,7,70,31.0,True,31.0
+Santiago Hills Elementary,K,3,38,17.0,True,17.0
+Santiago Hills Elementary,K,4,40,20.0,True,20.0
+Santiago Hills Elementary,K,5,43,20.0,True,20.0
+Santiago Hills Elementary,K,6,43,20.0,True,20.0
+Santiago Hills Elementary,K,7,41,20.0,True,20.0
+Springbrook Elementary,K,3,37,9.0,True,9.0
+Springbrook Elementary,K,4,40,11.0,True,11.0
+Springbrook Elementary,K,5,41,11.0,True,11.0
+Springbrook Elementary,K,6,39,10.0,True,10.0
+Springbrook Elementary,K,7,37,11.0,True,11.0
+Stone Creek Elementary,K,3,47,11.0,True,11.0
+Stone Creek Elementary,K,4,49,14.0,True,14.0
+Stone Creek Elementary,K,5,48,12.0,True,12.0
+Stone Creek Elementary,K,6,46,13.0,True,13.0
+Stone Creek Elementary,K,7,50,15.0,True,15.0
+Stonegate Elementary,K,3,85,4.0,True,4.0
+Stonegate Elementary,K,4,85,4.0,True,4.0
+Stonegate Elementary,K,5,88,4.0,True,4.0
+Stonegate Elementary,K,6,89,5.0,True,5.0
+Stonegate Elementary,K,7,88,4.0,True,4.0
+Turtle Rock Elementary,K,3,67,31.0,True,31.0
+Turtle Rock Elementary,K,4,65,26.0,True,26.0
+Turtle Rock Elementary,K,5,66,28.0,True,28.0
+Turtle Rock Elementary,K,6,66,27.0,True,27.0
+Turtle Rock Elementary,K,7,64,31.0,True,31.0
+University Park Elementary,K,3,61,25.0,True,25.0
+University Park Elementary,K,4,64,30.0,True,30.0
+University Park Elementary,K,5,65,30.0,True,30.0
+University Park Elementary,K,6,62,32.0,True,32.0
+University Park Elementary,K,7,61,30.0,True,30.0
+Westpark Elementary,K,3,88,33.0,True,33.0
+Westpark Elementary,K,4,87,32.0,True,32.0
+Westpark Elementary,K,5,86,21.0,True,21.0
+Westpark Elementary,K,6,89,31.0,True,31.0
+Westpark Elementary,K,7,88,31.0,True,31.0
+Woodbury Elementary,K,3,78,8.0,True,8.0
+Woodbury Elementary,K,4,80,8.0,True,8.0
+Woodbury Elementary,K,5,80,8.0,True,8.0
+Woodbury Elementary,K,6,78,7.0,True,7.0
+Woodbury Elementary,K,7,77,6.0,True,6.0
+Plaza Vista School,K,3,50,29.0,True,29.0
+Plaza Vista School,K,4,53,30.0,True,30.0
+Plaza Vista School,K,5,56,32.0,True,32.0
+Plaza Vista School,K,6,54,31.0,True,31.0
+Plaza Vista School,K,7,55,32.0,True,32.0
+Solis Park K - 8,K,3,81,27.0,True,27.0
+Solis Park K - 8,K,4,81,26.0,True,26.0
+Solis Park K - 8,K,5,81,26.0,True,26.0
+Solis Park K - 8,K,6,80,24.0,True,24.0
+Solis Park K - 8,K,7,77,25.0,True,25.0
+Vista Verde K-8,K,3,77,9.0,True,9.0
+Vista Verde K-8,K,4,76,9.0,True,9.0
+Vista Verde K-8,K,5,78,9.0,True,9.0
+Vista Verde K-8,K,6,78,6.0,True,6.0
+Vista Verde K-8,K,7,78,8.0,True,8.0
+Beacon Park K-8,K,3,69,40.0,True,40.0
+Beacon Park K-8,K,4,70,38.0,True,38.0
+Beacon Park K-8,K,5,68,38.0,True,38.0
+Beacon Park K-8,K,6,69,39.0,True,39.0
+Beacon Park K-8,K,7,69,37.0,True,37.0
+Cadence Park K - 8,K,3,68,22.0,True,22.0
+Cadence Park K - 8,K,4,69,24.0,True,24.0
+Cadence Park K - 8,K,5,68,23.0,True,23.0
+Cadence Park K - 8,K,6,66,21.0,True,21.0
+Cadence Park K - 8,K,7,61,23.0,True,23.0
+Alderwood Elementary,PK,3,54,9.0,True,9.0
+Alderwood Elementary,PK,4,55,9.0,True,9.0
+Alderwood Elementary,PK,5,56,9.0,True,9.0
+Alderwood Elementary,PK,6,54,9.0,True,9.0
+Alderwood Elementary,PK,7,54,9.0,True,9.0
+Bonita Canyon Elementary,PK,3,28,11.0,True,11.0
+Bonita Canyon Elementary,PK,4,30,10.0,True,10.0
+Bonita Canyon Elementary,PK,5,30,9.0,True,9.0
+Bonita Canyon Elementary,PK,6,29,9.0,True,9.0
+Bonita Canyon Elementary,PK,7,29,9.0,True,9.0
+Brywood Elementary,PK,3,19,2.0,True,2.0
+Brywood Elementary,PK,4,19,2.0,True,2.0
+Brywood Elementary,PK,5,19,2.0,True,2.0
+Brywood Elementary,PK,6,19,2.0,True,2.0
+Brywood Elementary,PK,7,18,2.0,True,2.0
+College Park Elementary,PK,3,30,10.0,True,10.0
+College Park Elementary,PK,4,30,9.0,True,9.0
+College Park Elementary,PK,5,31,11.0,True,11.0
+College Park Elementary,PK,6,33,10.0,True,10.0
+College Park Elementary,PK,7,32,11.0,True,11.0
+Culverdale Elementary,PK,3,23,4.0,True,4.0
+Culverdale Elementary,PK,4,23,4.0,True,4.0
+Culverdale Elementary,PK,5,22,4.0,True,4.0
+Culverdale Elementary,PK,6,20,4.0,True,4.0
+Culverdale Elementary,PK,7,18,2.0,True,2.0
+Cypress Village Elementary,PK,3,57,10.0,True,10.0
+Cypress Village Elementary,PK,4,54,12.0,True,12.0
+Cypress Village Elementary,PK,5,54,9.0,True,9.0
+Cypress Village Elementary,PK,6,55,10.0,True,10.0
+Cypress Village Elementary,PK,7,54,12.0,True,12.0
+Deerfield Elementary,PK,3,33,7.0,True,7.0
+Deerfield Elementary,PK,4,34,9.0,True,9.0
+Deerfield Elementary,PK,5,36,8.0,True,8.0
+Deerfield Elementary,PK,6,34,9.0,True,9.0
+Deerfield Elementary,PK,7,34,9.0,True,9.0
+Eastshore Elementary,PK,3,20,5.0,True,5.0
+Eastshore Elementary,PK,4,20,5.0,True,5.0
+Eastshore Elementary,PK,5,19,5.0,True,5.0
+Eastshore Elementary,PK,6,20,4.0,True,4.0
+Eastshore Elementary,PK,7,20,4.0,True,4.0
+Eastwood Elementary,PK,3,52,16.0,True,16.0
+Eastwood Elementary,PK,4,52,17.0,True,17.0
+Eastwood Elementary,PK,5,51,18.0,True,18.0
+Eastwood Elementary,PK,6,52,15.0,True,15.0
+Eastwood Elementary,PK,7,51,16.0,True,16.0
+Greentree Elementary,PK,3,23,9.0,True,9.0
+Greentree Elementary,PK,4,22,8.0,True,8.0
+Greentree Elementary,PK,5,23,7.0,True,7.0
+Greentree Elementary,PK,6,24,7.0,True,7.0
+Greentree Elementary,PK,7,22,8.0,True,8.0
+Loma Ridge Elementary,PK,3,55,4.0,True,4.0
+Loma Ridge Elementary,PK,4,54,5.0,True,5.0
+Loma Ridge Elementary,PK,5,52,9.0,True,9.0
+Loma Ridge Elementary,PK,6,53,5.0,True,5.0
+Loma Ridge Elementary,PK,7,52,5.0,True,5.0
+Meadow Park Elementary,PK,3,39,9.0,True,9.0
+Meadow Park Elementary,PK,4,39,8.0,True,8.0
+Meadow Park Elementary,PK,5,38,7.0,True,7.0
+Meadow Park Elementary,PK,6,38,8.0,True,8.0
+Meadow Park Elementary,PK,7,40,8.0,True,8.0
+Northwood Elementary,PK,3,37,10.0,True,10.0
+Northwood Elementary,PK,4,38,13.0,True,13.0
+Northwood Elementary,PK,5,37,11.0,True,11.0
+Northwood Elementary,PK,6,37,14.0,True,14.0
+Northwood Elementary,PK,7,38,14.0,True,14.0
+Oak Creek Elementary,PK,3,55,11.0,True,11.0
+Oak Creek Elementary,PK,4,54,7.0,True,7.0
+Oak Creek Elementary,PK,5,56,9.0,True,9.0
+Oak Creek Elementary,PK,6,55,7.0,True,7.0
+Oak Creek Elementary,PK,7,52,7.0,True,7.0
+Canyon View Elementary,PK,3,33,2.0,True,2.0
+Canyon View Elementary,PK,4,33,3.0,True,3.0
+Canyon View Elementary,PK,5,31,2.0,True,2.0
+Canyon View Elementary,PK,6,32,3.0,True,3.0
+Canyon View Elementary,PK,7,30,4.0,True,4.0
+Portola Springs Elementary,PK,3,58,13.0,True,13.0
+Portola Springs Elementary,PK,4,58,12.0,True,12.0
+Portola Springs Elementary,PK,5,57,12.0,True,12.0
+Portola Springs Elementary,PK,6,57,13.0,True,13.0
+Portola Springs Elementary,PK,7,57,13.0,True,13.0
+Santiago Hills Elementary,PK,3,23,7.0,True,7.0
+Santiago Hills Elementary,PK,4,23,6.0,True,6.0
+Santiago Hills Elementary,PK,5,23,6.0,True,6.0
+Santiago Hills Elementary,PK,6,25,6.0,True,6.0
+Santiago Hills Elementary,PK,7,25,6.0,True,6.0
+Springbrook Elementary,PK,3,36,4.0,True,4.0
+Springbrook Elementary,PK,4,36,5.0,True,5.0
+Springbrook Elementary,PK,5,35,4.0,True,4.0
+Springbrook Elementary,PK,6,37,5.0,True,5.0
+Springbrook Elementary,PK,7,36,4.0,True,4.0
+Stone Creek Elementary,PK,3,36,8.0,True,8.0
+Stone Creek Elementary,PK,4,36,6.0,True,6.0
+Stone Creek Elementary,PK,5,36,8.0,True,8.0
+Stone Creek Elementary,PK,6,35,7.0,True,7.0
+Stone Creek Elementary,PK,7,35,9.0,True,9.0
+Stonegate Elementary,PK,3,38,,False,0.0
+Stonegate Elementary,PK,4,39,,False,0.0
+Stonegate Elementary,PK,5,39,,False,0.0
+Stonegate Elementary,PK,6,39,,False,0.0
+Stonegate Elementary,PK,7,39,,False,0.0
+Turtle Rock Elementary,PK,3,36,14.0,True,14.0
+Turtle Rock Elementary,PK,4,35,10.0,True,10.0
+Turtle Rock Elementary,PK,5,34,9.0,True,9.0
+Turtle Rock Elementary,PK,6,34,10.0,True,10.0
+Turtle Rock Elementary,PK,7,34,12.0,True,12.0
+University Park Elementary,PK,3,45,15.0,True,15.0
+University Park Elementary,PK,4,45,15.0,True,15.0
+University Park Elementary,PK,5,46,16.0,True,16.0
+University Park Elementary,PK,6,46,16.0,True,16.0
+University Park Elementary,PK,7,44,15.0,True,15.0
+Westpark Elementary,PK,3,47,10.0,True,10.0
+Westpark Elementary,PK,4,51,8.0,True,8.0
+Westpark Elementary,PK,5,49,9.0,True,9.0
+Westpark Elementary,PK,6,53,9.0,True,9.0
+Westpark Elementary,PK,7,50,8.0,True,8.0
+Woodbury Elementary,PK,3,52,,False,0.0
+Woodbury Elementary,PK,4,54,,False,0.0
+Woodbury Elementary,PK,5,57,,False,0.0
+Woodbury Elementary,PK,6,54,,False,0.0
+Woodbury Elementary,PK,7,54,,False,0.0
+Plaza Vista School,PK,3,37,6.0,True,6.0
+Plaza Vista School,PK,4,38,8.0,True,8.0
+Plaza Vista School,PK,5,38,7.0,True,7.0
+Plaza Vista School,PK,6,37,7.0,True,7.0
+Plaza Vista School,PK,7,37,8.0,True,8.0
+Solis Park K - 8,PK,3,38,5.0,True,5.0
+Solis Park K - 8,PK,4,38,5.0,True,5.0
+Solis Park K - 8,PK,5,41,7.0,True,7.0
+Solis Park K - 8,PK,6,40,6.0,True,6.0
+Solis Park K - 8,PK,7,40,8.0,True,8.0
+Beacon Park K-8,PK,3,37,22.0,True,22.0
+Beacon Park K-8,PK,4,38,22.0,True,22.0
+Beacon Park K-8,PK,5,37,19.0,True,19.0
+Beacon Park K-8,PK,6,37,22.0,True,22.0
+Beacon Park K-8,PK,7,37,16.0,True,16.0
+Cadence Park K - 8,PK,3,38,2.0,True,2.0
+Cadence Park K - 8,PK,4,37,3.0,True,3.0
+Cadence Park K - 8,PK,5,38,3.0,True,3.0
+Cadence Park K - 8,PK,6,37,3.0,True,3.0
+Cadence Park K - 8,PK,7,34,3.0,True,3.0
+Alderwood Elementary,G1,3,86,49.0,True,49.0
+Alderwood Elementary,G1,4,87,53.0,True,53.0
+Alderwood Elementary,G1,5,88,54.0,True,54.0
+Alderwood Elementary,G1,6,90,55.0,True,55.0
+Alderwood Elementary,G1,7,88,62.0,True,62.0
+Bonita Canyon Elementary,G1,3,49,28.0,True,28.0
+Bonita Canyon Elementary,G1,4,49,25.0,True,25.0
+Bonita Canyon Elementary,G1,5,49,25.0,True,25.0
+Bonita Canyon Elementary,G1,6,49,22.0,True,22.0
+Bonita Canyon Elementary,G1,7,49,26.0,True,26.0
+Brywood Elementary,G1,3,52,28.0,True,28.0
+Brywood Elementary,G1,4,52,30.0,True,30.0
+Brywood Elementary,G1,5,51,27.0,True,27.0
+Brywood Elementary,G1,6,51,32.0,True,32.0
+Brywood Elementary,G1,7,49,31.0,True,31.0
+College Park Elementary,G1,3,43,22.0,True,22.0
+College Park Elementary,G1,4,44,24.0,True,24.0
+College Park Elementary,G1,5,45,24.0,True,24.0
+College Park Elementary,G1,6,45,24.0,True,24.0
+College Park Elementary,G1,7,45,24.0,True,24.0
+Culverdale Elementary,G1,3,60,37.0,True,37.0
+Culverdale Elementary,G1,4,62,39.0,True,39.0
+Culverdale Elementary,G1,5,61,38.0,True,38.0
+Culverdale Elementary,G1,6,60,36.0,True,36.0
+Culverdale Elementary,G1,7,58,38.0,True,38.0
+Cypress Village Elementary,G1,3,95,61.0,True,61.0
+Cypress Village Elementary,G1,4,93,64.0,True,64.0
+Cypress Village Elementary,G1,5,92,61.0,True,61.0
+Cypress Village Elementary,G1,6,89,62.0,True,62.0
+Cypress Village Elementary,G1,7,92,61.0,True,61.0
+Deerfield Elementary,G1,3,48,21.0,True,21.0
+Deerfield Elementary,G1,4,52,21.0,True,21.0
+Deerfield Elementary,G1,5,51,23.0,True,23.0
+Deerfield Elementary,G1,6,52,22.0,True,22.0
+Deerfield Elementary,G1,7,51,26.0,True,26.0
+Eastshore Elementary,G1,3,44,17.0,True,17.0
+Eastshore Elementary,G1,4,46,23.0,True,23.0
+Eastshore Elementary,G1,5,46,24.0,True,24.0
+Eastshore Elementary,G1,6,45,19.0,True,19.0
+Eastshore Elementary,G1,7,45,23.0,True,23.0
+Eastwood Elementary,G1,3,82,39.0,True,39.0
+Eastwood Elementary,G1,4,84,48.0,True,48.0
+Eastwood Elementary,G1,5,84,41.0,True,41.0
+Eastwood Elementary,G1,6,82,40.0,True,40.0
+Eastwood Elementary,G1,7,82,47.0,True,47.0
+Greentree Elementary,G1,3,46,28.0,True,28.0
+Greentree Elementary,G1,4,49,32.0,True,32.0
+Greentree Elementary,G1,5,47,32.0,True,32.0
+Greentree Elementary,G1,6,49,33.0,True,33.0
+Greentree Elementary,G1,7,49,33.0,True,33.0
+Loma Ridge Elementary,G1,3,94,54.0,True,54.0
+Loma Ridge Elementary,G1,4,92,54.0,True,54.0
+Loma Ridge Elementary,G1,5,93,54.0,True,54.0
+Loma Ridge Elementary,G1,6,94,54.0,True,54.0
+Loma Ridge Elementary,G1,7,94,57.0,True,57.0
+Meadow Park Elementary,G1,3,57,23.0,True,23.0
+Meadow Park Elementary,G1,4,56,28.0,True,28.0
+Meadow Park Elementary,G1,5,58,24.0,True,24.0
+Meadow Park Elementary,G1,6,56,23.0,True,23.0
+Meadow Park Elementary,G1,7,58,24.0,True,24.0
+Northwood Elementary,G1,3,61,46.0,True,46.0
+Northwood Elementary,G1,4,60,44.0,True,44.0
+Northwood Elementary,G1,5,59,46.0,True,46.0
+Northwood Elementary,G1,6,56,41.0,True,41.0
+Northwood Elementary,G1,7,56,43.0,True,43.0
+Oak Creek Elementary,G1,3,107,47.0,True,47.0
+Oak Creek Elementary,G1,4,109,54.0,True,54.0
+Oak Creek Elementary,G1,5,110,56.0,True,56.0
+Oak Creek Elementary,G1,6,110,48.0,True,48.0
+Oak Creek Elementary,G1,7,105,51.0,True,51.0
+Canyon View Elementary,G1,3,86,46.0,True,46.0
+Canyon View Elementary,G1,4,86,49.0,True,49.0
+Canyon View Elementary,G1,5,85,43.0,True,43.0
+Canyon View Elementary,G1,6,85,47.0,True,47.0
+Canyon View Elementary,G1,7,83,51.0,True,51.0
+Portola Springs Elementary,G1,3,95,60.0,True,60.0
+Portola Springs Elementary,G1,4,96,63.0,True,63.0
+Portola Springs Elementary,G1,5,98,66.0,True,66.0
+Portola Springs Elementary,G1,6,98,66.0,True,66.0
+Portola Springs Elementary,G1,7,96,70.0,True,70.0
+Santiago Hills Elementary,G1,3,47,30.0,True,30.0
+Santiago Hills Elementary,G1,4,48,32.0,True,32.0
+Santiago Hills Elementary,G1,5,46,25.0,True,25.0
+Santiago Hills Elementary,G1,6,47,33.0,True,33.0
+Santiago Hills Elementary,G1,7,47,31.0,True,31.0
+Springbrook Elementary,G1,3,49,25.0,True,25.0
+Springbrook Elementary,G1,4,50,26.0,True,26.0
+Springbrook Elementary,G1,5,49,23.0,True,23.0
+Springbrook Elementary,G1,6,49,25.0,True,25.0
+Springbrook Elementary,G1,7,48,26.0,True,26.0
+Stone Creek Elementary,G1,3,61,26.0,True,26.0
+Stone Creek Elementary,G1,4,61,25.0,True,25.0
+Stone Creek Elementary,G1,5,60,24.0,True,24.0
+Stone Creek Elementary,G1,6,60,22.0,True,22.0
+Stone Creek Elementary,G1,7,60,31.0,True,31.0
+Stonegate Elementary,G1,3,107,61.0,True,61.0
+Stonegate Elementary,G1,4,108,63.0,True,63.0
+Stonegate Elementary,G1,5,108,62.0,True,62.0
+Stonegate Elementary,G1,6,108,65.0,True,65.0
+Stonegate Elementary,G1,7,107,66.0,True,66.0
+Turtle Rock Elementary,G1,3,79,52.0,True,52.0
+Turtle Rock Elementary,G1,4,78,54.0,True,54.0
+Turtle Rock Elementary,G1,5,80,49.0,True,49.0
+Turtle Rock Elementary,G1,6,80,53.0,True,53.0
+Turtle Rock Elementary,G1,7,77,47.0,True,47.0
+University Park Elementary,G1,3,54,38.0,True,38.0
+University Park Elementary,G1,4,52,42.0,True,42.0
+University Park Elementary,G1,5,55,41.0,True,41.0
+University Park Elementary,G1,6,55,37.0,True,37.0
+University Park Elementary,G1,7,55,42.0,True,42.0
+Westpark Elementary,G1,3,116,48.0,True,48.0
+Westpark Elementary,G1,4,116,52.0,True,52.0
+Westpark Elementary,G1,5,118,34.0,True,34.0
+Westpark Elementary,G1,6,118,55.0,True,55.0
+Westpark Elementary,G1,7,115,53.0,True,53.0
+Woodbury Elementary,G1,3,121,60.0,True,60.0
+Woodbury Elementary,G1,4,123,54.0,True,54.0
+Woodbury Elementary,G1,5,124,58.0,True,58.0
+Woodbury Elementary,G1,6,123,54.0,True,54.0
+Woodbury Elementary,G1,7,122,70.0,True,70.0
+Plaza Vista School,G1,3,82,46.0,True,46.0
+Plaza Vista School,G1,4,82,54.0,True,54.0
+Plaza Vista School,G1,5,80,50.0,True,50.0
+Plaza Vista School,G1,6,82,53.0,True,53.0
+Plaza Vista School,G1,7,82,49.0,True,49.0
+Solis Park K - 8,G1,3,100,63.0,True,63.0
+Solis Park K - 8,G1,4,101,63.0,True,63.0
+Solis Park K - 8,G1,5,101,64.0,True,64.0
+Solis Park K - 8,G1,6,101,58.0,True,58.0
+Solis Park K - 8,G1,7,100,66.0,True,66.0
+Vista Verde K-8,G1,3,91,41.0,True,41.0
+Vista Verde K-8,G1,4,88,40.0,True,40.0
+Vista Verde K-8,G1,5,87,42.0,True,42.0
+Vista Verde K-8,G1,6,90,37.0,True,37.0
+Vista Verde K-8,G1,7,88,46.0,True,46.0
+Beacon Park K-8,G1,3,76,51.0,True,51.0
+Beacon Park K-8,G1,4,78,52.0,True,52.0
+Beacon Park K-8,G1,5,82,52.0,True,52.0
+Beacon Park K-8,G1,6,83,51.0,True,51.0
+Beacon Park K-8,G1,7,76,47.0,True,47.0
+Cadence Park K - 8,G1,3,89,44.0,True,44.0
+Cadence Park K - 8,G1,4,89,48.0,True,48.0
+Cadence Park K - 8,G1,5,90,49.0,True,49.0
+Cadence Park K - 8,G1,6,85,41.0,True,41.0
+Cadence Park K - 8,G1,7,88,46.0,True,46.0

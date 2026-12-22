@@ -1,51 +1,68 @@
-# Research overview
+# Welcome to the project!
 
-This work examines attendance denominators for transitional kindergarten (TK) and kindergarten (K) within [Feed California Kinders](https://github.com/whippedfruit/Feed-California-Kinders), with attention to the comparability of school attendance and meal records.
+Updated December 22, 2026.
 
-## Research question
+Imagine two children in the same school. One is in kindergarten and leaves school before lunch. The other is in first grade and stays for the full day. Do both children have the same opportunity to eat school meals?
 
-What do California's enrollment and absenteeism records establish about school-level TK/K attendance, and how closely do public-data estimates correspond to district-reported attendance?
+That is the kind of question we study in **Feed California Kinders**, a research project led by Professor Andrew Penner. Taiel Lucile maintains this companion repository.
 
-The distinction matters because meal analyses require numerators and denominators aligned by school, grade, and reporting period. Public statewide records do not provide school-by-grade annual attended student-days directly.
+## 1. What are we trying to find out?
 
-## Analytical approach
+California schools provide free meals to students. We want to understand whether younger children have the same access to breakfast and lunch as older children. We are interested in whether half-day and full-day school schedules make a difference.
 
-1. Extract school-level Census enrollment and grouped absence measures from CDE records.
-2. Construct combined TK/K attendance estimates under explicit calendar and enrollment assumptions.
-3. Assess record coverage, suppression, and source consistency; examine alternative denominator specifications.
-4. Compare estimates with district attendance where available and separately audit the scope and linkability of meal records.
+We cannot answer this question by looking at meal counts alone. A school with more students will probably serve more meals. We also need to know how many students were at school when meals were served.
 
-The [calculation map](repository_workflow.md) identifies the scripts and outputs, and the [denominator method note](denominator_method_note.md) discusses the measurement assumptions.
+## 2. How do we measure meal rates?
 
-## Ventura comparison
+Let's say kindergarten students attended school for a total of 500 days. The school served 300 lunches to kindergarten students during those days.
 
-The October 31, 2026 source check includes 17 matched Ventura schools:
+**300 ÷ 500 × 100 = 60 lunches per 100 attended student-days.**
 
-| Measure | Sum of average daily students |
-| --- | ---: |
-| District-reported TK/K ADA | 1,179.14 |
-| Census-based estimate | 1,186.06 |
-| Cumulative-enrollment estimate | 1,236.06 |
+This does not mean 60% of individual children ate lunch. A child who eats lunch five times is counted five times.
 
-In this matched set, the Census-based estimate is closer to district-reported attendance. The comparison is district-specific and does not establish statewide performance. See the [comparison file](../results/2025_26/ventura_17_school_ada_validation.csv) and [validation note](ventura_tkk_ada_validation_2026-10.md).
+Now imagine the school only tells us it served 1,000 lunches across *all* grades. We do not know how many of those lunches went to kindergarten. That is one of our biggest challenges.
 
-## Measurement boundaries
+### Words you will see often
 
-The principal 2025–26 measure is `TK/K Census enrollment − combined TK/K absence days / 180`. The 180-day benchmark is assumed; Census enrollment and cumulative enrollment capture different populations and neither records individual enrollment duration. Separately reported TK, K, or grade 1 estimates allocate absences from broader grade groups rather than observing grade-specific attendance directly.
-
-The FNS10 meal claims are service-site meal totals, not kindergarten-specific student counts. Proposed name-based site matches remain unverified. The 2024–25 meal claims and 2025–26 attendance estimates also cover different school years, so these files do not establish a statewide kindergarten meal-participation rate.
-
-## Research materials
-
-| Resource | Contents |
+| Word | Meaning |
 | --- | --- |
-| [Current status](current_status.md) | Verified results, revisions, and open measurement questions |
-| [Results index](../results/README.md) | Statewide and district tables, validation, and source-review outputs |
-| [2025–26 variable guide](reading_2025_26_files.md) | File structure and field definitions |
-| [Denominator method note](denominator_method_note.md) | Estimands, proxy specifications, and sensitivity analysis |
-| [Calculation map](repository_workflow.md) | Source-to-output relationships |
-| [Original sources and commands](../data/README.md) | Inputs and reproduction instructions |
-| [October 31 audit](independent_research_integrity_audit_2026_10_31.md) | Source checks and corrected claims |
-| [Documentation index](README.md) | District studies and historical notes |
+| TK | Transitional kindergarten, a grade before kindergarten. Some files label younger children PK or Preschool. We check what each label means. |
+| K | Kindergarten |
+| Census enrollment | How many students were enrolled on one specific day |
+| Student-days | The total number of days students attended. 20 students attending 5 days = 100 student-days. |
+| ADA | Average daily attendance: the average number of students attending school each day |
+| ADP | Average daily meal participation: the average number of meals recorded per day |
+| CDS code | A 14-digit school ID used by California. Keep it as text so the first zeros are not lost. |
+| FNS10 | California's meal claims file. It counts breakfasts and lunches by site and month, not by grade. |
 
-The [Lodi handoff](../studies/lodi_2025_26/README.md) documents the November school-level kindergarten meal review. The [results index](../results/README.md#202425-statewide-meal-claims) links to the November 4 statewide meal-site matching review.
+## 3. What have we worked on since September?
+
+| When | What we did |
+| --- | --- |
+| September–October | Used California enrollment and absence files to estimate attendance. [Earlier project memo](archive/penner_memo_2026-09-24.md) |
+| October | Checked the original files and compared our attendance estimates with records from Ventura. [Ventura check](ventura_tkk_ada_validation_2026-10.md) |
+| November | Compared meal-site names with school names in the state directory. Some names look alike but belong to different schools. [Matching work](fns10_pubschls_2026_11_04_comparison.md) |
+| November | Made figures comparing breakfast and lunch rates from kindergarten to fifth grade in Lodi. [Lodi figures](../studies/lodi_2025_26/K5_MEAL_COMPARISONS.md) |
+| December | Tested a math model using Irvine data where we already knew the answer. The model gave the wrong answer. [Irvine test](../studies/irvine_grade_mixing/README.md) |
+
+## 4. What have we learned?
+
+**Irvine:** We have meals and attendance by grade for five school days, November 3–7, 2025. Younger students (PK and K combined) had about 29 recorded lunches per 100 days attended. First graders had about 56. We then hid the grade-level meal counts and tested whether a model using total lunches and attendance by grade could recover that difference. It did not. We need a better method before using it statewide.
+
+**Ventura:** We compared the actual attendance reported by the district with two estimates for 17 schools. One estimate was closer to the actual total. We cannot assume it will be equally accurate in other districts.
+
+**Lodi:** We compared grades K–5 in 31 schools. Using one method to estimate attendance, kindergarten had the lowest overall breakfast and lunch rates. Different ways of estimating attendance can change the comparison. We still need to confirm which days the meal counts cover and how TK meals are coded.
+
+**California:** We can estimate attendance for many schools, but we are missing two things: reliable identifiers linking each meal site to the correct school, and statewide meal counts by grade. We have not calculated a reliable statewide kindergarten meal rate.
+
+## 5. What can you do first?
+
+You do not have to read every file in this repository. Start with these three things:
+
+1. Read [our data guide](DATA_MAP.md). It explains where the original files are and what they measure.
+2. Open [the Irvine pilot](../studies/irvine_grade_mixing/README.md). The example at the top explains why school totals are difficult to use.
+3. Pick a small task from [the first-task guide](CONTRIBUTOR_WORKPLAN.md). You do not need to do all three.
+
+If you would like to read the existing Irvine, Ventura, or Lodi reports, ask the team for access. You do not need to recreate them.
+
+We are still learning from the data. It is okay for a check to show that our first idea does not work. Knowing what the data cannot tell us is useful too.

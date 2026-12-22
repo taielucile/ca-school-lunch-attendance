@@ -1,5 +1,7 @@
 # Documentation index
 
+**First visit:** [onboarding guide](START_HERE.md) · [data map](DATA_MAP.md) · [starter tasks](CONTRIBUTOR_WORKPLAN.md) · [December Irvine pilot](../studies/irvine_grade_mixing/README.md).
+
 Research documentation includes methods, source verification, district analyses, and historical decisions. Subsequent audits may supersede earlier results.
 
 ## Overview and reference

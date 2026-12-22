@@ -2,6 +2,10 @@
 
 Statewide and district outputs are organized below by research question. The [2025–26 variable guide](../docs/reading_2025_26_files.md) defines the file fields; the [research status](../docs/current_status.md) records source checks and corrections.
 
+## December 22 pilot
+
+[Reproducible Irvine grade-mixing pilot](../studies/irvine_grade_mixing/README.md) contains R/Python code, the public-source aggregate input, R outputs, and direct known-answer validation. This pilot does not estimate statewide meal participation.
+
 ## Selected results
 
 | Question | File | What it tells you |

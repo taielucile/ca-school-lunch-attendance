@@ -1,5 +1,7 @@
 # Research status
 
+**December 22 update:** The [new researcher guide](START_HERE.md) and [contributor workplan](CONTRIBUTOR_WORKPLAN.md) summarize this research and the next steps. The [Irvine grade-mixing pilot](../studies/irvine_grade_mixing/README.md) finds that school-level aggregate regression fails to recover a known grade-specific lunch-rate difference. Do not use the statewide grade-mixing model to rank districts until it has passed known-answer validation. Earlier results below retain their original dates and assumptions.
+
 The October 31 source audit covers statewide attendance and Ventura. The November 4 reviews cover statewide meal-site matching and the Elk Grove checkpoint. The Lodi source reconciliation is dated November 8, with service-date and grade-label follow-up on November 11. The November 25 update extends the Lodi meal comparisons to K–5. CDE means California Department of Education.
 
 ## Where the work stands
