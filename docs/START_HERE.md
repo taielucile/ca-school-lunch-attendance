@@ -35,14 +35,15 @@ Now imagine the school only tells us it served 1,000 lunches across *all* grades
 | CDS code | A 14-digit school ID used by California. Keep it as text so the first zeros are not lost. |
 | FNS10 | California's meal claims file. It counts breakfasts and lunches by site and month, not by grade. |
 
-## 3. What have we worked on since September?
+## 3. How has the project developed?
 
-| When | What we did |
-| --- | --- |
-| September–October | Used California enrollment and absence files to estimate attendance. [Earlier project memo](archive/penner_memo_2026-09-24.md) |
-| October | Checked the original files and compared our attendance estimates with records from Ventura. [Ventura check](ventura_tkk_ada_validation_2026-10.md) |
-| November | Made figures comparing breakfast and lunch rates from kindergarten to fifth grade in Lodi. [Lodi figures](../studies/lodi_2025_26/K5_MEAL_COMPARISONS.md) |
-| December | Tested a math model using Irvine data where we already knew the answer. The model gave the wrong answer. [Irvine test](../studies/irvine_grade_mixing/README.md) |
+**September: Figuring out how to measure meal participation.** We began by looking at the attendance and enrollment information available from California and from districts like Irvine and Lodi. We needed a reliable way to compare meal counts when schools had different numbers of students and different attendance patterns. Because the statewide files did not give us actual attended days for each grade, we explored several ways to estimate attendance.
+
+**October: Checking whether those estimates were reasonable.** We looked more closely at how each district collected and reported its data. Irvine gave us a useful short period of actual attendance, and Ventura gave us a way to compare annual estimates with district-reported attendance. We also explored how the attendance estimates could be used across more California schools. This helped us understand which comparisons were possible and where we still needed better data.
+
+**November: Comparing meal participation within districts.** With a clearer understanding of the attendance data, we worked on district-level meal comparisons and reports. In Ventura, we could look at differences between grades using district attendance information. Lodi was more complicated because we had meal counts by grade but attendance information for the school as a whole. We developed grade-level attendance estimates and used them to compare kindergarten with grades 1–5, while documenting the limitations.
+
+**December: Bringing the district work together and thinking about California statewide.** We've been revisiting the attendance assumptions and comparing what the district findings tell us. The next challenge is that California's statewide meal counts combine grades. We are testing whether we can estimate participation for the younger grades using data from districts where we already know the answer. This will help us decide what analyses are possible and what additional data the team needs.
 
 ## 4. What have we learned?
 
