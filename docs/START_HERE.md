@@ -41,7 +41,6 @@ Now imagine the school only tells us it served 1,000 lunches across *all* grades
 | --- | --- |
 | September–October | Used California enrollment and absence files to estimate attendance. [Earlier project memo](archive/penner_memo_2026-09-24.md) |
 | October | Checked the original files and compared our attendance estimates with records from Ventura. [Ventura check](ventura_tkk_ada_validation_2026-10.md) |
-| November | Compared meal-site names with school names in the state directory. Some names look alike but belong to different schools. [Matching work](fns10_pubschls_2026_11_04_comparison.md) |
 | November | Made figures comparing breakfast and lunch rates from kindergarten to fifth grade in Lodi. [Lodi figures](../studies/lodi_2025_26/K5_MEAL_COMPARISONS.md) |
 | December | Tested a math model using Irvine data where we already knew the answer. The model gave the wrong answer. [Irvine test](../studies/irvine_grade_mixing/README.md) |
 
